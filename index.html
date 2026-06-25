@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milecrest — Reach the crest of every mile</title>
+  <meta name="description" content="Milecrest is a ranked running game. Log a run, earn XP, climb competitive tiers, unlock badges, and share stylized rank cards. Reach the crest of every mile." />
+  <meta name="theme-color" content="#0A0B0F" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Milecrest — Reach the crest of every mile" />
+  <meta property="og:description" content="A ranked running game. Earn XP, climb tiers, compete with friends, and share your rank cards." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/icon.png" />
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon.png" />
+
+  <!-- Fonts: Sora (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Aurora background glow -->
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__blob aurora__blob--1"></span>
+    <span class="aurora__blob aurora__blob--2"></span>
+    <span class="aurora__blob aurora__blob--3"></span>
+  </div>
+
+  <a class="skip-link" href="#top">Skip to content</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Milecrest home">
+        <img class="brand__logo" src="assets/mascot/mascot-head.png" alt="Milecrest mascot logo" />
+        <span class="brand__name">Milecrest</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#ranks">Ranks</a>
+        <a href="#compete">Compete</a>
+        <a href="#mascot">The Crew</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="#download">Get the App</a>
+      </div>
+
+      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+      <a href="#features">Features</a>
+      <a href="#ranks">Ranks</a>
+      <a href="#compete">Compete</a>
+      <a href="#mascot">The Crew</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--primary" href="#download">Get the App</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            Ranked running game · Android
+          </span>
+          <h1 class="hero__title">
+            Reach the crest of <span class="grad-text">every mile</span>
+          </h1>
+          <p class="hero__sub">
+            Log a run, earn XP, and climb seven competitive tiers — from Bronze to Elite.
+            Unlock badges, battle friends on the leaderboards, and share stylized rank cards.
+            Milecrest wraps the habit of running in a game loop.
+          </p>
+
+          <div class="hero__cta">
+            <a class="store-badge" href="#download" aria-label="Download on the App Store">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16.36 12.78c-.02-2.05 1.67-3.03 1.75-3.08-.95-1.4-2.43-1.59-2.96-1.61-1.26-.13-2.46.74-3.1.74-.64 0-1.62-.72-2.67-.7-1.37.02-2.64.8-3.35 2.03-1.43 2.48-.37 6.15 1.02 8.16.68.99 1.49 2.1 2.55 2.06 1.02-.04 1.41-.66 2.65-.66 1.23 0 1.58.66 2.66.64 1.1-.02 1.79-1 2.46-1.99.78-1.14 1.1-2.25 1.12-2.31-.02-.01-2.15-.82-2.18-3.27zM14.4 6.84c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.21-.52.6-.98 1.56-.86 2.48.9.07 1.83-.46 2.39-1.13z"/></svg>
+              <span class="store-badge__text">
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a class="store-badge store-badge--play" href="#download" aria-label="Get it on Google Play">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.2c-.3.3-.5.7-.5 1.3v17c0 .6.2 1 .5 1.3l.1.1L13 12.1v-.2L3.7 2.1l-.1.1zm12.8 13.2L13.3 12.3l-9.1 9.2c.4.3.9.3 1.5 0l11.3-6.4-.6-.7zm3-3.7-2.4-1.4-3.4 3.4 3.4 3.4 2.4-1.4c.7-.4.7-1.6 0-2zM5.7 2.5c-.6-.3-1.1-.3-1.5 0l9.1 9.2 3.1-3.1L5.7 2.5z"/></svg>
+              <span class="store-badge__text">
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num">7</span>
+              <span class="hero__stat-label">Competitive tiers</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">6</span>
+              <span class="hero__stat-label">Distance leaderboards</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">∞</span>
+              <span class="hero__stat-label">XP to earn</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__art reveal">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <img class="hero__mascot" src="assets/mascot/mascot-hero.png" alt="Milecrest bunny mascot" />
+          <!-- Floating rank chips -->
+          <div class="float-chip float-chip--xp">
+            <span class="float-chip__icon">⚡</span>
+            <span><strong>+43 XP</strong><small>Afternoon Run</small></span>
+          </div>
+          <div class="float-chip float-chip--rank">
+            <span class="float-chip__badge tier-gold"></span>
+            <span><strong>Gold III</strong><small>Top 22%</small></span>
+          </div>
+          <div class="float-chip float-chip--streak">
+            <span class="float-chip__icon">🔥</span>
+            <span><strong>8 day</strong><small>streak</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>EARN XP</span><span>•</span><span>CLIMB TIERS</span><span>•</span><span>BEAT FRIENDS</span><span>•</span><span>UNLOCK BADGES</span><span>•</span><span>SHARE RANK CARDS</span><span>•</span>
+          <span>EARN XP</span><span>•</span><span>CLIMB TIERS</span><span>•</span><span>BEAT FRIENDS</span><span>•</span><span>UNLOCK BADGES</span><span>•</span><span>SHARE RANK CARDS</span><span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURE SHOWCASE ===================== -->
+    <section class="showcase section" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">The game loop</span>
+          <h2 class="section__title">Running, but make it <span class="grad-text">competitive</span></h2>
+          <p class="section__lead">Most run trackers are commodities. Milecrest is a game — every step earns XP, every week defends your rank.</p>
+        </div>
+
+        <div class="showcase__grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon icon-rank">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M5 16 3 5l5.5 4L12 3l3.5 6L21 5l-2 11H5zm0 2h14v2H5v-2z"/></svg>
+            </div>
+            <h3>Get your running rank</h3>
+            <p>A true competitive rank from your runs — global and regional standings, plus rank-over-time charts.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon icon-compete">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h8v-2.5c0-.8.3-1.5.8-2.1A12 12 0 0 0 8 13zm8 0c-.5 0-1.1 0-1.7.1 1 .7 1.7 1.7 1.7 2.9V19h7v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg>
+            </div>
+            <h3>Compete with friends</h3>
+            <p>Friends, Global &amp; Local leaderboards across 800m, 1K, 5K, 10K, half &amp; marathon distances.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon icon-track">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M3 17h2v-6H3v6zm4 0h2V7H7v10zm4 0h2v-3h-2v3zm4 0h2V9h-2v8zm4 0h2V5h-2v12zM3 19h18v2H3v-2z"/></svg>
+            </div>
+            <h3>Track your progress</h3>
+            <p>Live GPS distance, pace &amp; time, route maps, weekly summaries, and a full activity history.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon icon-xp">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg>
+            </div>
+            <h3>Earn XP, level up</h3>
+            <p>Every run awards XP based on distance and pace. Hit thresholds, level up, and unlock badges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ALTERNATING FEATURE ROWS ===================== -->
+    <section class="feature-rows section" id="compete">
+      <div class="container">
+
+        <div class="feature-row reveal">
+          <div class="feature-row__media">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="mock mock--rank">
+                  <div class="mock__top"><span class="lvl-pill">Lv 37</span><span class="streak-pill">🔥 8</span></div>
+                  <div class="rank-emblem tier-diamond"></div>
+                  <div class="mock__rank-name">CHAMPION III</div>
+                  <div class="mock__rrr">1,734 RR</div>
+                  <div class="xp-bar"><span style="width:66%"></span></div>
+                  <div class="mock__xp-row"><span>XP 61,431</span><span>NEED 31,441</span></div>
+                  <div class="mock__standings">
+                    <div><small>Global</small><strong>#43,403</strong></div>
+                    <div><small>Regional</small><strong>#1,330</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-row__copy">
+            <span class="kicker">Rank engine</span>
+            <h2>Climb seven tiers,<br>defend your crest</h2>
+            <p>Bronze → Silver → Gold → Platinum → Diamond → Master → Elite. Your rank rises with consistency — and <strong>decays if you stop running</strong>. The crest is yours to defend.</p>
+            <ul class="check-list">
+              <li>Real XP per run (distance × pace factor + completion bonus)</li>
+              <li>Animated rank-up reveal with haptics</li>
+              <li>Inactivity decay keeps every tier earned</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature-row feature-row--reverse reveal">
+          <div class="feature-row__media">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="mock mock--board">
+                  <div class="board-tabs"><span>Friends</span><span>Global</span><span class="active">Local</span></div>
+                  <div class="board-title">10 KM</div>
+                  <div class="podium">
+                    <div class="podium__item"><span class="podium__ava"></span><small>Jacko</small><b>3377</b></div>
+                    <div class="podium__item podium__item--first"><span class="podium__ava"></span><small>Daniel</small><b>3394</b></div>
+                    <div class="podium__item"><span class="podium__ava"></span><small>Maxxy</small><b>3351</b></div>
+                  </div>
+                  <ul class="board-list">
+                    <li><span>4</span><span class="board-ava"></span><span class="board-name">Chloe</span><b>3328 RP</b></li>
+                    <li><span>5</span><span class="board-ava"></span><span class="board-name">Nedd P</span><b>3317 RP</b></li>
+                    <li><span>6</span><span class="board-ava"></span><span class="board-name">Cameron</span><b>3309 RP</b></li>
+                    <li class="board-list__you"><span>34</span><span class="board-ava"></span><span class="board-name">You</span><b>1212 RP</b></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-row__copy">
+            <span class="kicker">Leaderboards</span>
+            <h2>Battle friends,<br>the city, the world</h2>
+            <p>Toggle between <strong>Friends</strong>, <strong>Global</strong> and <strong>Local</strong> boards. Compete across six classic race distances, and see exactly where you stand — you're always inserted at your true position.</p>
+            <ul class="check-list">
+              <li>800m · 1K · 5K · 10K · Half · Marathon boards</li>
+              <li>Overall ranking by XP, distance boards by best time</li>
+              <li>Follow friends and chase their times</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature-row reveal">
+          <div class="feature-row__media">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="mock mock--run">
+                  <div class="mock--run__map"></div>
+                  <div class="run-stats">
+                    <div class="run-stat"><small>TIME</small><b>01:12:33</b></div>
+                    <div class="run-stat"><small>DISTANCE</small><b>13.23<i>km</i></b></div>
+                    <div class="run-stat"><small>PACE / KM</small><b>04:55</b></div>
+                    <div class="run-stat run-stat--xp"><small>XP EARNED</small><b>+2,246</b></div>
+                  </div>
+                  <div class="run-pause">❚❚</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-row__copy">
+            <span class="kicker">Live tracking</span>
+            <h2>Every run,<br>tracked &amp; rewarded</h2>
+            <p>Live foreground GPS draws your route in real time with distance, pace and split metrics. Finish, and your run is saved with the XP you earned baked in.</p>
+            <ul class="check-list">
+              <li>Live distance, pace &amp; time with route map</li>
+              <li>Pause / resume / finish, screen kept awake</li>
+              <li>Post-run summary saved to your history</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== RANK TIERS ===================== -->
+    <section class="ranks section" id="ranks">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">The ladder</span>
+          <h2 class="section__title">Seven tiers. <span class="grad-text">One crest.</span></h2>
+          <p class="section__lead">Every tier is a milestone. Hit the XP threshold to promote — and keep running so you don't slide back down.</p>
+        </div>
+
+        <div class="ranks__grid">
+          <div class="tier-card reveal" style="--tier:#CD7F32">
+            <div class="tier-card__emblem"></div>
+            <h3>Bronze</h3><p>Where every crest begins.</p>
+          </div>
+          <div class="tier-card reveal" style="--tier:#C0C0C0">
+            <div class="tier-card__emblem"></div>
+            <h3>Silver</h3><p>Consistency starts to show.</p>
+          </div>
+          <div class="tier-card reveal" style="--tier:#FFD700">
+            <div class="tier-card__emblem"></div>
+            <h3>Gold</h3><p>A runner with a routine.</p>
+          </div>
+          <div class="tier-card reveal" style="--tier:#5BC0EB">
+            <div class="tier-card__emblem"></div>
+            <h3>Platinum</h3><p>Top of your local pack.</p>
+          </div>
+          <div class="tier-card reveal" style="--tier:#B9F2FF">
+            <div class="tier-card__emblem"></div>
+            <h3>Diamond</h3><p>Rare air. Few make it.</p>
+          </div>
+          <div class="tier-card tier-card--animated reveal" style="--tier:#8B5CF6">
+            <div class="tier-card__emblem"></div>
+            <h3>Master</h3><p>Elite company, animated crest.</p>
+          </div>
+          <div class="tier-card tier-card--animated reveal" style="--tier:#22D3EE">
+            <div class="tier-card__emblem"></div>
+            <h3>Elite</h3><p>The summit. The crest of crests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MASCOT / BRAND ===================== -->
+    <section class="mascot-band section" id="mascot">
+      <div class="container mascot-band__grid">
+        <div class="mascot-band__art reveal">
+          <video class="mascot-band__video" autoplay muted loop playsinline poster="assets/mascot/mascot-run.png">
+            <source src="assets/mascot/mascot-run.mp4" type="video/mp4" />
+          </video>
+          <img class="mascot-band__still mascot-band__still--1" src="assets/mascot/mascot-celebrate.png" alt="Milecrest mascot celebrating" />
+          <img class="mascot-band__still mascot-band__still--2" src="assets/mascot/mascot-rest.png" alt="Milecrest mascot resting" />
+        </div>
+        <div class="mascot-band__copy reveal">
+          <span class="kicker">Meet the crew</span>
+          <h2 class="section__title">Your running buddy<br>with <span class="grad-text">attitude</span></h2>
+          <p class="section__lead">The Milecrest bunny is along for every mile — hyping your PRs, celebrating rank-ups, and chilling on your rest days. Streetwear fit, gold-framed shades, zero chill on the leaderboard.</p>
+          <a class="btn btn--primary" href="#download">Run with the crew</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SHARE CARDS ===================== -->
+    <section class="share-band section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Flex it</span>
+          <h2 class="section__title">Share cards worth <span class="grad-text">screenshotting</span></h2>
+          <p class="section__lead">Auto-generated, stylized recaps of your runs and rank-ups — built to look incredible on stories and feeds.</p>
+        </div>
+        <div class="share-cards reveal">
+          <div class="share-card">
+            <div class="share-card__head"><img src="assets/mascot/mascot-head.png" alt=""><span>Milecrest</span></div>
+            <div class="rank-emblem tier-gold share-card__emblem"></div>
+            <div class="share-card__tier">GOLD III</div>
+            <div class="share-card__row"><span>13.23 km</span><span>04:55 /km</span><span>+2,246 XP</span></div>
+          </div>
+          <div class="share-card share-card--alt">
+            <div class="share-card__head"><img src="assets/mascot/mascot-head.png" alt=""><span>Milecrest</span></div>
+            <div class="rank-emblem tier-diamond share-card__emblem"></div>
+            <div class="share-card__tier">RANK UP!</div>
+            <div class="share-card__row"><span>Platinum</span><span>→</span><span>Diamond I</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DOWNLOAD CTA ===================== -->
+    <section class="cta section" id="download">
+      <div class="container cta__inner reveal">
+        <img class="cta__mascot" src="assets/mascot/mascot-celebrate.png" alt="Milecrest mascot celebrating" />
+        <h2 class="cta__title">Ready to <span class="grad-text">reach the crest?</span></h2>
+        <p class="cta__sub">Download Milecrest, log your first run, and start climbing today.</p>
+        <div class="hero__cta hero__cta--center">
+          <a class="store-badge" href="#" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16.36 12.78c-.02-2.05 1.67-3.03 1.75-3.08-.95-1.4-2.43-1.59-2.96-1.61-1.26-.13-2.46.74-3.1.74-.64 0-1.62-.72-2.67-.7-1.37.02-2.64.8-3.35 2.03-1.43 2.48-.37 6.15 1.02 8.16.68.99 1.49 2.1 2.55 2.06 1.02-.04 1.41-.66 2.65-.66 1.23 0 1.58.66 2.66.64 1.1-.02 1.79-1 2.46-1.99.78-1.14 1.1-2.25 1.12-2.31-.02-.01-2.15-.82-2.18-3.27zM14.4 6.84c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.21-.52.6-.98 1.56-.86 2.48.9.07 1.83-.46 2.39-1.13z"/></svg>
+            <span class="store-badge__text"><small>Download on the</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-badge store-badge--play" href="#" aria-label="Get it on Google Play">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.2c-.3.3-.5.7-.5 1.3v17c0 .6.2 1 .5 1.3l.1.1L13 12.1v-.2L3.7 2.1l-.1.1zm12.8 13.2L13.3 12.3l-9.1 9.2c.4.3.9.3 1.5 0l11.3-6.4-.6-.7zm3-3.7-2.4-1.4-3.4 3.4 3.4 3.4 2.4-1.4c.7-.4.7-1.6 0-2zM5.7 2.5c-.6-.3-1.1-.3-1.5 0l9.1 9.2 3.1-3.1L5.7 2.5z"/></svg>
+            <span class="store-badge__text"><small>GET IT ON</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+        <p class="cta__note">Android first · iOS coming soon</p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Good to know</span>
+          <h2 class="section__title">Questions, answered</h2>
+        </div>
+        <div class="faq__list reveal">
+          <details class="faq__item">
+            <summary>How does the rank system work?</summary>
+            <p>Every run earns XP based on distance and pace, plus a completion bonus. Accumulated XP promotes you through seven tiers — Bronze to Elite. Stop running and inactivity decay slowly trims your XP, so the rank stays meaningful.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Which platforms are supported?</summary>
+            <p>Milecrest launches on Android first, with iOS planned to follow on the same codebase.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Is my run data private?</summary>
+            <p>Milecrest is local-first — your runs, profile and rank live on your device. See our <a href="privacy-policy/index.html">Privacy Policy</a> for the full details.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do I need a subscription?</summary>
+            <p>Download and start climbing for free. Log a run, earn your first XP, and watch your rank rise.</p>
+          </details>
+          <details class="faq__item">
+            <summary>What distances can I compete on?</summary>
+            <p>Six classic race distances — 800m, 1K, 5K, 10K, half-marathon and marathon — each with its own leaderboard ranked by your best time.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#top">
+          <img class="brand__logo" src="assets/mascot/mascot-head.png" alt="" />
+          <span class="brand__name">Milecrest</span>
+        </a>
+        <p>Reach the crest of every mile.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#ranks">Ranks</a>
+        <a href="#compete">Leaderboards</a>
+        <a href="#download">Download</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="mailto:support@milecrest.io">Support</a>
+        <a href="privacy-policy/index.html">Privacy Policy</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer__col">
+        <h4>Get in touch</h4>
+        <a href="mailto:support@milecrest.io">support@milecrest.io</a>
+        <span class="footer__muted">Milecrest.io</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Milecrest.io · All rights reserved.</span>
+      <span>Built for runners who like to win.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
